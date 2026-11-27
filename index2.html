@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>梅津 貴宏 | PRO コースのみなさんへ</title>
+  <meta name="description" content="PRO コースの受講仲間・講師のみなさんへ。梅津 貴宏の自己紹介です。">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --surface: #ffffff;
+      --text: #1f2328;
+      --muted: #5f6670;
+      --line: #e6e3dc;
+      --accent: #0f766e;
+      --accent-soft: #e6f2f0;
+      --max: 720px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP",
+        "Yu Gothic", system-ui, sans-serif;
+      line-height: 1.85;
+      letter-spacing: 0.02em;
+      -webkit-font-smoothing: antialiased;
+      overflow-wrap: anywhere;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ===== 冒頭：誰向けか＋いちばん伝えたいこと ===== */
+    .hero {
+      padding: 40px 0 48px;
+    }
+
+    .for {
+      display: inline-block;
+      margin: 0 0 24px;
+      padding: 4px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 999px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 7vw, 2.5rem);
+      line-height: 1.45;
+      font-weight: 800;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      background: linear-gradient(transparent 62%, #b9e3dc 62%);
+    }
+
+    .hero .sub {
+      margin: 0 0 32px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .me {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    .avatar {
+      flex: none;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.3rem;
+    }
+
+    .me p { margin: 0; line-height: 1.5; }
+    .me .name { font-weight: 700; font-size: 1.15rem; }
+    .me .kana { color: var(--muted); font-size: 0.8rem; letter-spacing: 0.1em; }
+
+    /* ===== セクション共通 ===== */
+    section { padding: 40px 0; }
+
+    h2 {
+      margin: 0 0 20px;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::before {
+      content: "";
+      width: 6px;
+      height: 1.1em;
+      border-radius: 3px;
+      background: var(--accent);
+    }
+
+    /* ===== やりたいこと（強調） ===== */
+    .want {
+      background: var(--accent);
+      color: #fff;
+      border-radius: 16px;
+      padding: 28px 22px;
+    }
+
+    .want h2 { color: #fff; }
+    .want h2::before { background: #fff; }
+
+    .want-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 14px;
+    }
+
+    .want-list li {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .want-list strong {
+      display: block;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      margin-bottom: 6px;
+    }
+
+    .want-list span { font-size: 0.92rem; opacity: 0.92; }
+
+    .why {
+      margin: 20px 0 0;
+      font-size: 0.95rem;
+    }
+
+    /* ===== これまで ===== */
+    .career {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 18px;
+      border-left: 2px solid var(--line);
+      display: grid;
+      gap: 22px;
+    }
+
+    .career li { position: relative; }
+
+    .career li::before {
+      content: "";
+      position: absolute;
+      left: -25px;
+      top: 0.55em;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 2px solid var(--accent);
+    }
+
+    .career h3 { margin: 0; font-size: 1rem; line-height: 1.6; }
+    .career p { margin: 2px 0 0; color: var(--muted); font-size: 0.92rem; }
+
+    /* ===== 話しかけるきっかけ ===== */
+    .topics {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .topics li {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .topics b { display: block; color: var(--accent); margin-bottom: 2px; }
+
+    .closing {
+      margin: 24px 0 0;
+      font-weight: 600;
+    }
+
+    footer {
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- 冒頭：誰向けか → いちばん伝えたいこと → 名前 -->
+    <header class="hero">
+      <p class="for">PRO コースの受講仲間・講師のみなさんへ</p>
+      <h1>だれもが<em>社会課題を解決できる</em>世の中を、サービスでつくりたい。</h1>
+      <p class="sub">そのためのサービスを作りたくて、PRO コースに参加しました。</p>
+      <div class="me">
+        <div class="avatar" aria-hidden="true">梅</div>
+        <div>
+          <p class="name">梅津 貴宏</p>
+          <p class="kana">ウメツ タカヒロ</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- やりたいこと（強調） -->
+      <section class="want">
+        <h2>作りたいもの</h2>
+        <ul class="want-list">
+          <li>
+            <strong>一般の人が社会課題の解決に参加できるサービス</strong>
+            <span>専門家でなくても、身近な課題に取り組めるようにしたい。</span>
+          </li>
+          <li>
+            <strong>問題解決力を伸ばせるサービス</strong>
+            <span>自分で考えて課題を解決できる人を、世の中に増やしたい。</span>
+          </li>
+        </ul>
+        <p class="why">副業でワークショップのファシリテーターをするなかで、「自分で課題を解決できる人が増えれば、社会はもっと良くなる」と感じてきました。それをサービスにするのが目標です。</p>
+      </section>
+
+      <!-- これまで -->
+      <section>
+        <h2>これまでの仕事</h2>
+        <ol class="career">
+          <li>
+            <h3>会計システムの導入コンサル（10年）</h3>
+          </li>
+          <li>
+            <h3>フリーランスのフードコーディネーター</h3>
+          </li>
+          <li>
+            <h3>コンサル会社</h3>
+            <p>業務改革の支援、コンサルティングサービスの営業、インサイドセールスチームの立ち上げ</p>
+          </li>
+          <li>
+            <h3>ベンチャー企業の事業責任者</h3>
+            <p>漫画の電子配信サービスのプラットフォームを提供</p>
+          </li>
+          <li>
+            <h3>副業：ワークショップのファシリテーター</h3>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 話しかけるきっかけ -->
+      <section>
+        <h2>こんな話題で話しかけてください</h2>
+        <ul class="topics">
+          <li><b>社会課題</b>関心のあるテーマ、ぜひ聞かせてください</li>
+          <li><b>問題解決・ワークショップ</b>場づくりや進め方の話</li>
+          <li><b>新しいチームの立ち上げ</b>インサイドセールスや新規事業の話</li>
+          <li><b>会計・業務改革</b>システム導入や業務の見直し</li>
+          <li><b>食べもの</b>元フードコーディネーターです</li>
+          <li><b>漫画</b>電子配信の裏側の話</li>
+        </ul>
+        <p class="closing">どの話題でも大歓迎です。気軽に声をかけてください！</p>
+      </section>
+    </main>
+
+    <footer>
+      梅津 貴宏｜PRO コース 第1回 自己紹介
+    </footer>
+  </div>
+</body>
+</html>

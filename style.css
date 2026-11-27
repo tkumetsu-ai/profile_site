@@ -1,0 +1,297 @@
+/* ===== 色・サイズの設定（ここを変えると全体の雰囲気が変わります） ===== */
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #6b6b6b;
+  --line: #e8e8e8;
+  --accent: #1a1a1a;
+  --tag-bg: #f4f4f4;
+  --max-width: 720px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --text: #ececec;
+    --muted: #9a9a9a;
+    --line: #2a2a2a;
+    --accent: #ececec;
+    --tag-bg: #1e1e1e;
+  }
+}
+
+/* ===== ベース ===== */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP",
+    "Yu Gothic", system-ui, sans-serif;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+main, .site-header, .site-footer {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ===== ヘッダー ===== */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+.logo {
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.08em;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 20px;
+  font-size: 0.85rem;
+}
+
+.site-header nav a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.site-header nav a:hover { color: var(--text); }
+
+/* ===== ヒーロー ===== */
+.hero {
+  padding: 72px 0 88px;
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: grid;
+  place-items: center;
+  background: var(--tag-bg);
+  border: 1px solid var(--line);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.name-en {
+  margin: 4px 0 28px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.lead {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+/* ===== セクション共通 ===== */
+.section {
+  padding: 56px 0;
+  border-top: 1px solid var(--line);
+}
+
+.section h2 {
+  margin: 0 0 28px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.section h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.section p { margin: 0; }
+
+/* ===== About ===== */
+.about-grid {
+  display: grid;
+  gap: 32px;
+}
+
+.facts {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  font-size: 0.92rem;
+}
+
+.facts div {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+}
+
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+
+/* ===== Skills ===== */
+.skills {
+  display: grid;
+  gap: 24px;
+}
+
+.skills h3 {
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags li {
+  padding: 2px 12px;
+  font-size: 0.85rem;
+  background: var(--tag-bg);
+  border-radius: 999px;
+}
+
+/* ===== Career ===== */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 28px;
+}
+
+.timeline li {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
+}
+
+.period {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  padding-top: 2px;
+}
+
+.timeline p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* ===== Works ===== */
+.works {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.work {
+  display: block;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.work:hover {
+  border-color: var(--muted);
+  transform: translateY(-2px);
+}
+
+.work p {
+  margin: 6px 0 14px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.work .meta {
+  font-size: 0.75rem;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+/* ===== Contact ===== */
+.links {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+.links a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+  transition: border-color 0.2s;
+}
+
+.links a:hover { border-color: var(--accent); }
+
+/* ===== フッター ===== */
+.site-footer {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
+
+/* ===== スマホ対応 ===== */
+@media (max-width: 560px) {
+  .site-header nav { gap: 14px; font-size: 0.78rem; }
+  .site-header nav a:nth-child(n+4) { display: none; } /* 狭い画面ではメニューを絞る */
+  .hero { padding: 40px 0 64px; }
+  .timeline li { grid-template-columns: 1fr; gap: 2px; }
+}
+
+@media (min-width: 640px) {
+  .about-grid { grid-template-columns: 1.6fr 1fr; }
+  .skills { grid-template-columns: repeat(3, 1fr); }
+}
